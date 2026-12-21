@@ -1,58 +1,52 @@
 # Muhammad Hunaid Haroon
 
-### ERP & AI Engineer | Business Analyst | Enterprise Technology
+**ERP & AI Engineer | Senior Business Analyst | ERP Implementation & Integration**
 
-8+ years of professional experience across ERP implementations, business analysis, project management, finance operations and supply chain.
+I bring **8+ years of experience** across ERP implementation, business analysis, project delivery, finance operations and supply chain. I work at the intersection of business processes and engineering: translating operational problems into reliable ERP workflows, integrations, automation and data-driven controls.
 
-I am developing practical engineering solutions focused on scalable ERP platforms, reusable applications, AI intelligence services, automation and business intelligence.
+My engineering focus is building reusable ERP applications and AI capabilities for **Odoo and ERPNext**, with an emphasis on security, explainability, maintainability and measurable business outcomes.
 
-## Engineering Portfolio
+## Core strengths
 
-### 1. ERP & AI Engineering Lab
-[View Repository](https://github.com/muhammadhunaid20/erp-ai-engineering-lab)
+- **ERP delivery:** Odoo, ERPNext/Frappe, requirements analysis, fit-gap, configuration, UAT, migration, training and go-live.
+- **Business domains:** Finance & accounting, procurement, inventory, warehousing, manufacturing, sales, CRM, fixed assets and HR/payroll.
+- **Engineering:** Python, SQL, PostgreSQL, REST APIs, Docker, Linux, Git and CI/CD.
+- **Applied AI:** LLM integrations, AI agents, RAG, embeddings, pgvector, MCP, evaluation, RBAC and auditability.
+- **Data & BI:** Data analysis, reconciliation, ETL/ELT concepts, Power BI, DAX and Power Query; expanding into dbt and Snowflake.
 
-Central engineering portfolio covering scalable ERP and AI architecture, infrastructure, integration and multi-project deployment strategy.
+## Featured engineering portfolio
 
-### 2. Odoo Enterprise Extensions
-Reusable Odoo 20 application architecture, modular addons, business workflows and deployment automation.
+### ERP & AI Engineering Portfolio
+[Open the main portfolio repository](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio)
 
-### 3. ERPNext Enterprise Extensions
-ERPNext 16 and Frappe application architecture, reusable business functionality and integrations.
+A simulated, employer-safe engineering portfolio organized around four reusable products:
 
-### 4. Enterprise ERP AI Platform
-Shared AI architecture for Odoo, ERPNext and future ERP integrations.
+1. **AI ERP Application** — native adapters for ERPNext 15/16 and Odoo 19/20.
+2. **Enterprise AI Intelligence Platform** — shared AI services, agents, RAG, pgvector, evaluations and guardrails.
+3. **ERP Integration & MCP Platform** — REST integrations, controlled MCP tools, authorization and project context.
+4. **Data Engineering & BI Platform** — SQL, Python, data quality, ETL/ELT and analytics architecture.
 
-## Technology Stack
+The flagship application explores practical enterprise scenarios such as Trial Balance versus Stock Valuation reconciliation, evidence-based discrepancy investigation, queue/worker monitoring and role-aware ERP assistance.
 
-**ERP:** Odoo 20, ERPNext 16, Frappe
+## Selected work
 
-**Programming & Data:** Python, SQL, PostgreSQL
+- [AI Payroll Verification Agent](https://github.com/muhammadhunaid20/ai-payroll-verification-agent)
+- [Power BI — Fuzail Candies Analysis](https://github.com/muhammadhunaid20/FuzailCandiesAnalysisUsingPowerBI)
+- [Power Query practice](https://github.com/muhammadhunaid20/Power-of-Power-Query)
+- [Power Pivot practice](https://github.com/muhammadhunaid20/PowerOfPowerPivot)
 
-**AI Engineering:** AI Agents, RAG, Embeddings, pgvector, MCP, REST APIs
+## How I approach engineering
 
-**Infrastructure:** Docker, Linux, Git, CI/CD, Kubernetes-ready architecture
+- Start with a business control or operational problem, then define acceptance criteria.
+- Extend ERP platforms through supported application mechanisms rather than changing standard core code.
+- Preserve native ERP permissions and isolate each deployment's configuration and data.
+- Use deterministic logic for financial calculations; use AI to explain and investigate, not invent accounting results.
+- Validate with tests and real runtime checks, and clearly distinguish implemented, tested, prototype and planned capabilities.
 
-**Data & BI:** ETL/ELT, Snowflake, dbt, Power BI
+All work in the main portfolio is presented as simulated engineering work using synthetic data. It does not contain employer-owned code, confidential information or production credentials.
 
-## Enterprise AI Use Cases
+## Current direction
 
-- Trial Balance vs Stock Valuation reconciliation
-- Finance discrepancy investigation
-- Inventory and warehouse intelligence
-- Procurement controls
-- Background job and worker monitoring
-- Role-aware AI assistance and controlled automation
+Building deeper hands-on capability in ERP application engineering, enterprise AI integration and data engineering—with a focus on practical, testable solutions for complex business operations.
 
-## Engineering Principles
-
-- Reusable applications and shared AI services
-- ERP-native extensions without modifying standard core
-- Independent project configurations and environments
-- RBAC, project isolation and security guardrails
-- Automated testing, evaluations and auditability
-
-## Current Focus
-
-Building an engineering portfolio targeting scalable enterprise ERP and AI solutions for 1,000+ independently managed projects.
-
-*This portfolio distinguishes professional experience from ongoing personal engineering projects and planned architecture.*
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?logo=github)](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio)
