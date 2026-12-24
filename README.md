@@ -2,9 +2,9 @@
 
 # Muhammad Hunaid Haroon
 
-### ERP & AI Engineer | Odoo & ERPNext | Python · SQL · Applied AI
+### AI ERP Engineer | Odoo & ERPNext Consultant | Python | LLM, RAG, MCP & pgvector Integrations | Enterprise Automation
 
-Designing reusable ERP applications, intelligent workflows, integrations and data-driven controls.
+Building ERP extensions and practical AI-enabled enterprise workflows.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadhunaid/)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)](https://github.com/muhammadhunaid20)
@@ -16,43 +16,49 @@ Designing reusable ERP applications, intelligent workflows, integrations and dat
 
 ## About
 
-I bring **8+ years of experience** across ERP implementation, business analysis, project delivery, finance operations and supply chain. My work connects business-process understanding with practical engineering: translating operational requirements into maintainable ERP workflows, integrations, automation and data controls.
+I am an **AI ERP Engineer and ERP Functional Consultant** with **7+ years of experience** in ERP implementation, business analysis, business process re-engineering, and enterprise workflow optimization.
 
-My current technical focus is **ERP & AI Engineering**, with hands-on work around **Odoo, ERPNext/Frappe, Python, SQL, PostgreSQL, LLM integrations, RAG, pgvector and MCP**.
+My experience combines ERP domain knowledge with software engineering and applied AI. I focus on translating operational requirements into maintainable ERP applications, integrations, automation and data-driven controls.
 
-## Core capabilities
+My technical work spans **Odoo, ERPNext/Frappe, Python, SQL, PostgreSQL, LLM integrations, retrieval-augmented generation (RAG), vector search, pgvector and Model Context Protocol (MCP)**.
+
+## Core technical expertise
 
 | Area | Technologies and practices |
 |---|---|
 | ERP platforms | Odoo, ERPNext, Frappe |
-| ERP delivery | Requirements analysis, fit-gap, configuration, UAT, migration, training, integrations and go-live |
-| Business processes | Finance & accounting, procurement, inventory, warehousing, manufacturing, sales, CRM, fixed assets, HR/payroll |
-| Software & data | Python, SQL, PostgreSQL, REST APIs |
-| Applied AI | LLM integration, agents, RAG, embeddings, pgvector, MCP, evaluations and guardrails |
-| Security & controls | RBAC, permission-aware access, deterministic reconciliation and auditability |
-| Infrastructure | Docker, Linux, Git, GitHub Actions, CI/CD |
-| Analytics | Power BI, DAX, Power Query; dbt and Snowflake exploration |
+| ERP engineering | Python, ERP customization, application architecture, REST APIs |
+| ERP delivery | Requirements analysis, fit-gap, configuration, UAT, migration, integrations and go-live |
+| Business processes | Finance & accounting, procurement, inventory, warehousing, manufacturing, sales, CRM, fixed assets and HR/payroll |
+| Applied AI | LLM integration, AI assistants, agent workflows, RAG concepts, embeddings, semantic search, pgvector and MCP |
+| Security & controls | Role-based access control (RBAC), permission-aware retrieval, deterministic reconciliation and auditability |
+| Data & infrastructure | SQL, PostgreSQL, Docker, Linux, Git and CI/CD |
+| Analytics | Power BI, DAX and Power Query |
 
-## Featured engineering work
+## Featured engineering projects
 
-### 1. ERP & AI Engineering Portfolio
+### 1. AI ERP Application — Four Version-Specific Integrations
 
-[**Open the main portfolio →**](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio)
+[**Explore the main engineering portfolio →**](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio)
 
-A four-product architecture built around reusable ERP and AI capabilities:
+A unified AI ERP engineering project with four native, version-specific applications:
 
-- **AI ERP Application** — native adapters for ERPNext 15/16 and Odoo 19/20.
-- **Enterprise AI Intelligence Platform** — shared agents, RAG, pgvector, evaluations, guardrails and audit.
-- **ERP Integration & MCP Platform** — REST integrations, controlled MCP tools, authorization and project context.
-- **Data Engineering & BI Platform** — SQL, Python, ETL/ELT, data quality and analytics architecture.
+- **AI Odoo 19**
+- **AI Odoo 20**
+- **AI ERPNext 15**
+- **AI ERPNext 16**
 
-**Technical entry points:** [Technical overview](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/docs/TECHNICAL-OVERVIEW.md) · [Product catalogue](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/PRODUCTS.md) · [Finance reconciliation case study](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/docs/case-studies/finance-reconciliation.md)
+The architecture is intended to extend existing ERP platforms rather than replace them. Development focuses on configurable AI providers, ERP-aware assistants, permission-conscious context retrieval and intelligent operational workflows.
+
+Implementation status, validation evidence and outstanding limitations are documented in the [product status matrix](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/PRODUCT-STATUS.md). RAG, MCP, comprehensive authorization validation and other roadmap capabilities should be treated as work in progress unless explicitly marked as implemented and tested.
+
+**Technical documentation:** [Architecture overview](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/docs/TECHNICAL-OVERVIEW.md) · [Product catalogue](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/PRODUCTS.md)
 
 ### 2. AI Payroll Verification Agent
 
 [**View repository →**](https://github.com/muhammadhunaid20/ai-payroll-verification-agent)
 
-An applied AI project focused on payroll verification workflows and exception analysis.
+A goal-driven Python and LLM-based agent that uses tool calling and structured business data to support payroll verification, discrepancy analysis and human-reviewed corrections. Deterministic Python logic performs the verification; the agent coordinates the workflow and explains evidence. This project does not currently implement RAG or a vector database.
 
 ### 3. Power BI — Fuzail Candies Analysis
 
@@ -60,24 +66,24 @@ An applied AI project focused on payroll verification workflows and exception an
 
 A data analysis and visualization project using Power BI.
 
-### 4. Power Query and Power Pivot
+### 4. Data Analytics Practice
 
-- [Power Query practice and examples](https://github.com/muhammadhunaid20/Power-of-Power-Query)
-- [Power Pivot practice and examples](https://github.com/muhammadhunaid20/PowerOfPowerPivot)
-- [DAX examples](https://github.com/muhammadhunaid20/DAX)
+- [Power Query](https://github.com/muhammadhunaid20/Power-of-Power-Query)
+- [Power Pivot](https://github.com/muhammadhunaid20/PowerOfPowerPivot)
+- [DAX](https://github.com/muhammadhunaid20/DAX)
 
 ## Engineering principles
 
-- Model the business process and define acceptance criteria before implementation.
-- Extend ERP platforms through supported application mechanisms rather than modifying standard core code.
-- Preserve native ERP permissions and isolate project configuration and data.
-- Use deterministic logic for financial calculations; use AI to explain evidence and investigate exceptions.
+- Understand business processes and define acceptance criteria before implementation.
+- Extend ERP platforms through supported application mechanisms instead of modifying standard core code.
+- Preserve native ERP permissions and isolate application configuration and data.
+- Use deterministic logic for financial calculations; use AI to assist with evidence discovery and exception analysis.
 - Keep sensitive operations controlled, traceable and auditable.
-- Distinguish implemented, tested, prototype and planned capabilities.
+- Clearly distinguish implemented, tested, prototype and planned capabilities.
 
 ## Current technical direction
 
-Deepening practical engineering across native ERP application development, AI-assisted enterprise workflows, secure integrations, data engineering and reproducible testing.
+Building practical expertise across native ERP application development, AI-assisted enterprise workflows, secure integrations, contextual retrieval, testing and data engineering.
 
 ## Connect
 
@@ -86,4 +92,4 @@ Deepening practical engineering across native ERP application development, AI-as
 
 ---
 
-<sub>Portfolio demonstrations use simulated projects and synthetic data. No confidential records, production credentials or proprietary employer code are included. Implementation status and known limitations are documented in the relevant repositories.</sub>
+<sub>Portfolio demonstrations use simulated projects and synthetic data. No confidential records, production credentials or proprietary employer code are included. Refer to each repository's documentation for implementation status, test evidence and known limitations.</sub>
