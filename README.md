@@ -1,95 +1,80 @@
-<div align="center">
-
 # Muhammad Hunaid Haroon
 
-### AI ERP Engineer | Odoo & ERPNext Consultant | Python | LLM, RAG, MCP & pgvector Integrations | Enterprise Automation
+### AI ERP Engineer | Odoo & ERPNext | Python | LLM Integrations | Enterprise Automation
 
-Building ERP extensions and practical AI-enabled enterprise workflows.
+I build practical AI-enabled extensions for enterprise resource planning platforms, combining 8+ years of ERP implementation, business analysis, functional consulting and project delivery experience with hands-on engineering in Python, Odoo, ERPNext, PostgreSQL and Docker.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadhunaid/)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)](https://github.com/muhammadhunaid20)
-[![Main Portfolio](https://img.shields.io/badge/Engineering-Portfolio-2F6FEB)](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/muhammadhunaid/) · [Engineering Portfolio](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio) · [All repositories](https://github.com/muhammadhunaid20?tab=repositories)
 
 ---
 
-## About
+## Engineering focus
 
-I am an **AI ERP Engineer and ERP Functional Consultant** with **7+ years of experience** in ERP implementation, business analysis, business process re-engineering, and enterprise workflow optimization.
+My work connects enterprise workflows with modern AI capabilities. I focus on native ERP extensions, provider integrations, reliable business logic, permission-aware data access and human-controlled automation.
 
-My experience combines ERP domain knowledge with software engineering and applied AI. I focus on translating operational requirements into maintainable ERP applications, integrations, automation and data-driven controls.
+**Core technologies:** Odoo · ERPNext/Frappe · Python · SQL · REST APIs · PostgreSQL · Docker · Git/GitHub · LLM integrations
 
-My technical work spans **Odoo, ERPNext/Frappe, Python, SQL, PostgreSQL, LLM integrations, retrieval-augmented generation (RAG), vector search, pgvector and Model Context Protocol (MCP)**.
+**AI engineering areas:** AI assistants · tool calling · RAG · embeddings · vector search · pgvector · MCP · evaluations · guardrails
 
-## Core technical expertise
-
-| Area | Technologies and practices |
-|---|---|
-| ERP platforms | Odoo, ERPNext, Frappe |
-| ERP engineering | Python, ERP customization, application architecture, REST APIs |
-| ERP delivery | Requirements analysis, fit-gap, configuration, UAT, migration, integrations and go-live |
-| Business processes | Finance & accounting, procurement, inventory, warehousing, manufacturing, sales, CRM, fixed assets and HR/payroll |
-| Applied AI | LLM integration, AI assistants, agent workflows, RAG concepts, embeddings, semantic search, pgvector and MCP |
-| Security & controls | Role-based access control (RBAC), permission-aware retrieval, deterministic reconciliation and auditability |
-| Data & infrastructure | SQL, PostgreSQL, Docker, Linux, Git and CI/CD |
-| Analytics | Power BI, DAX and Power Query |
+RAG, pgvector, MCP and comprehensive evaluation/security controls are active engineering areas and roadmap items in the portfolio; they should not be interpreted as completed production capabilities across every product.
 
 ## Featured engineering projects
 
-### 1. AI ERP Application — Four Version-Specific Integrations
+### 1. AI ERP Engineering Portfolio
 
-[**Explore the main engineering portfolio →**](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio)
+[**Open the canonical portfolio repository →**](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio)
 
-A unified AI ERP engineering project with four native, version-specific applications:
+A version-specific AI ERP product family extending existing ERP platforms rather than replacing them:
 
-- **AI Odoo 19**
-- **AI Odoo 20**
-- **AI ERPNext 15**
-- **AI ERPNext 16**
+| Application | Current evidence |
+|---|---|
+| **AI Odoo 20** | Development beta: configurable Ollama/OpenAI/Anthropic provider setup, real inference connection test and chatbot integration exercised in an Odoo 20 test environment. |
+| **AI ERPNext 16** | Alpha: Frappe app foundation and local Ollama chat tested. |
+| **AI ERPNext 15** | Alpha: app/API foundation and basic checks documented; live model validation and broader permission testing remain outstanding. |
+| **AI Odoo 19** | Alpha: addon/workspace foundation with static checks; runtime chatbot and provider inference are not yet established. |
 
-The architecture is intended to extend existing ERP platforms rather than replace them. Development focuses on configurable AI providers, ERP-aware assistants, permission-conscious context retrieval and intelligent operational workflows.
+The engineering roadmap includes permission-aware retrieval, document ingestion, RAG, embeddings, pgvector, MCP integrations, automated evaluations, auditability and stronger guardrails.
 
-Implementation status, validation evidence and outstanding limitations are documented in the [product status matrix](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/PRODUCT-STATUS.md). RAG, MCP, comprehensive authorization validation and other roadmap capabilities should be treated as work in progress unless explicitly marked as implemented and tested.
+- [Product status matrix](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/feature/ai-odoo20-payroll-foundation/PRODUCT-STATUS.md)
+- [Architecture documentation](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/feature/ai-odoo20-payroll-foundation/docs/architecture/SCALABLE-ERP-AI-PLATFORM.md)
+- [Installation and configuration — AI Odoo 20](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/feature/ai-odoo20-payroll-foundation/applications/odoo/ai_odoo20/README.md)
 
-**Technical documentation:** [Architecture overview](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/docs/TECHNICAL-OVERVIEW.md) · [Product catalogue](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/blob/main/PRODUCTS.md)
+### 2. AI Odoo 20 Payroll
 
-### 2. AI Payroll Verification Agent
+[**View the payroll application →**](https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio/tree/feature/ai-odoo20-payroll-foundation/applications/odoo/ai_odoo20_payroll)
 
-[**View repository →**](https://github.com/muhammadhunaid20/ai-payroll-verification-agent)
+An independent Odoo 20 Community payroll foundation covering salary categories and rules, structures, employment agreements, payroll runs, payslip generation and review/approval workflows. Accounting posting, statutory localization and production certification remain outside the current implementation.
 
-A goal-driven Python and LLM-based agent that uses tool calling and structured business data to support payroll verification, discrepancy analysis and human-reviewed corrections. Deterministic Python logic performs the verification; the agent coordinates the workflow and explains evidence. This project does not currently implement RAG or a vector database.
+### 3. AI Payroll Verification Agent
 
-### 3. Power BI — Fuzail Candies Analysis
+[**View the agent repository →**](https://github.com/muhammadhunaid20/ai-payroll-verification-agent)
 
-[**View repository →**](https://github.com/muhammadhunaid20/FuzailCandiesAnalysisUsingPowerBI)
+A Python and OpenRouter-powered working prototype integrating Google Sheets for payroll data validation, discrepancy identification and human-reviewed corrections. Deterministic checks support the verification workflow; consequential updates remain subject to human approval.
 
-A data analysis and visualization project using Power BI.
+## ERP and enterprise domain
 
-### 4. Data Analytics Practice
-
-- [Power Query](https://github.com/muhammadhunaid20/Power-of-Power-Query)
-- [Power Pivot](https://github.com/muhammadhunaid20/PowerOfPowerPivot)
-- [DAX](https://github.com/muhammadhunaid20/DAX)
+- **ERP platforms:** Odoo, ERPNext, Frappe
+- **Business processes:** Finance and accounting, procurement, inventory, sales, CRM, manufacturing, costing, fixed assets, HR and payroll
+- **ERP delivery:** Requirements analysis, process mapping, fit-gap analysis, functional specifications, data migration, UAT, training and go-live
+- **Engineering:** Python, SQL, REST APIs, PostgreSQL, Docker, Linux, Git and GitHub
+- **Applied AI:** LLM integration, AI assistants, tool calling, RAG and vector-search engineering concepts
+- **Enterprise controls:** RBAC, permission-aware retrieval, deterministic validation, human-in-the-loop workflows, guardrails and audit concepts
 
 ## Engineering principles
 
-- Understand business processes and define acceptance criteria before implementation.
-- Extend ERP platforms through supported application mechanisms instead of modifying standard core code.
-- Preserve native ERP permissions and isolate application configuration and data.
-- Use deterministic logic for financial calculations; use AI to assist with evidence discovery and exception analysis.
-- Keep sensitive operations controlled, traceable and auditable.
-- Clearly distinguish implemented, tested, prototype and planned capabilities.
-
-## Current technical direction
-
-Building practical expertise across native ERP application development, AI-assisted enterprise workflows, secure integrations, contextual retrieval, testing and data engineering.
+- Extend ERP platforms through native application mechanisms.
+- Respect authenticated-user permissions and data boundaries.
+- Use deterministic logic for financial and operational calculations.
+- Keep humans in control of consequential business operations.
+- Test before claiming functionality or production readiness.
+- Publish implementation status, limitations and validation evidence.
+- Use synthetic data in public demonstrations; never publish credentials or confidential records.
 
 ## Connect
 
-- **LinkedIn:** [linkedin.com/in/muhammadhunaid](https://www.linkedin.com/in/muhammadhunaid/)
-- **GitHub:** [github.com/muhammadhunaid20](https://github.com/muhammadhunaid20)
+- **LinkedIn:** https://www.linkedin.com/in/muhammadhunaid/
+- **Engineering portfolio:** https://github.com/muhammadhunaid20/erp-ai-engineering-portfolio
 
 ---
 
-<sub>Portfolio demonstrations use simulated projects and synthetic data. No confidential records, production credentials or proprietary employer code are included. Refer to each repository's documentation for implementation status, test evidence and known limitations.</sub>
+<sub>Project descriptions distinguish working prototypes, tested foundations, alpha/beta applications and planned capabilities. Refer to each linked repository for the latest implementation and validation status.</sub>
